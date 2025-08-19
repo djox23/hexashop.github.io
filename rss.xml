@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Hexashop</title>
+    <link>https://www.yoursite.com/</link>
+    <description>Latest products and updates from our store</description>
+    <language>en-us</language>
+
+    <item>
+      <title>New Green Jacket</title>
+      <link>https://www.yoursite.com/#women</link>
+      <description>Trend-forward green jacket for women. Price: $75</description>
+      <pubDate>Mon, 19 Aug 2025 12:00:00 +0200</pubDate>
+      <guid>https://www.yoursite.com/#women-wj01</guid>
+    </item>
+
+    <item>
+      <title>Classic Dress</title>
+      <link>https://www.yoursite.com/#women</link>
+      <description>Elegant classic dress. Price: $45</description>
+      <pubDate>Mon, 19 Aug 2025 12:05:00 +0200</pubDate>
+      <guid>https://www.yoursite.com/#women-cd01</guid>
+    </item>
+  </channel>
+</rss>

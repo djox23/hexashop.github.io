@@ -1,0 +1,23 @@
+.wrongInput{
+    border: 1px solid rgb(170, 6, 6);
+}
+
+.goodInput{
+    border: 1px solid limegreen;
+}
+
+.ptag{
+    display: none;
+}
+
+.goodP{
+    color:limegreen;
+    font-size: large;
+    text-align: center;
+}
+
+.badP{
+    color: rgb(170, 6, 6);
+    font-size: large;
+    text-align: center;
+}
